@@ -1,6 +1,16 @@
 Welcome to the react-learning wiki!
 
-Useful React Links:
+# Basic concepts
+- Functional component vs Class component
+- Props
+- State
+- Life Cycle
+- Hooks
+- HoC
+- Rendering Props
+
+
+Useful Links:
 
 https://roadmap.sh/frontend
 
