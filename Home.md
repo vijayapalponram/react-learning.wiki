@@ -9,6 +9,12 @@ Welcome to the react-learning wiki!
 - HoC
 - Rendering Props
 
+Pre-requisites:
+
+https://nodejs.org/en/
+
+https://git-scm.com/download/win
+
 
 Useful Links:
 
