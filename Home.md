@@ -8,6 +8,7 @@ Welcome to the react-learning wiki!
 - Hooks
 - HoC
 - Rendering Props
+- Routes
 
 # Pre-requisites:
 
